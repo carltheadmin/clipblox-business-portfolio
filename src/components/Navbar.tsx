@@ -34,13 +34,15 @@ export function Navbar() {
           className="group flex items-center gap-3.5 focus:outline-none"
           aria-label="ClipBlox Home"
         >
-          <div className="w-9 h-9 bg-[#141414] border border-[#242426] group-hover:border-[#D71920] transition-colors flex items-center justify-center relative">
-            <span className="w-2.5 h-5 bg-[#D71920] block mr-0.5" />
-            <div className="flex flex-col gap-1">
-              <span className="w-3 h-2 bg-white block" />
-              <span className="w-3 h-2 bg-[#D71920] block" />
-            </div>
-          </div>
+
+<div className="w-9 h-9 bg-[#141414] border border-[#242426] group-hover:border-[#D71920] transition-colors flex items-center justify-center overflow-hidden">
+  <img
+    src="/clipblox-logo.png"
+    alt="ClipBlox Logo"
+    className="w-full h-full object-contain"
+  />
+</div>
+
           <div className="flex flex-col">
             <span className="font-display font-bold text-lg tracking-wider text-white leading-none">
               CLIPBLOX
